@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+my_env/
+
+ppo_model.zip
+evaluation_report.txt
